@@ -1,0 +1,356 @@
+{
+  "format": "vote-atlas-manifest/1",
+  "jurisdiction": "tx",
+  "terms": [
+    {
+      "term": 82,
+      "label": "82nd Legislature",
+      "years": [
+        2011,
+        2012
+      ],
+      "file": "tx-82.json",
+      "bytes": 982218,
+      "sessions": [
+        "82R",
+        "821"
+      ],
+      "lastVoteDate": "2011-06-29",
+      "chambers": {
+        "H": {
+          "members": 150,
+          "rollCalls": 1774,
+          "records": 266100,
+          "coverage": {
+            "found": 1791,
+            "read": 1774,
+            "skipped": 17,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 2388,
+          "records": 74028,
+          "coverage": {
+            "found": 2389,
+            "read": 2388,
+            "skipped": 1,
+            "impliedYeas": 1711,
+            "repeated": 177
+          }
+        }
+      }
+    },
+    {
+      "term": 83,
+      "label": "83rd Legislature",
+      "years": [
+        2013,
+        2014
+      ],
+      "file": "tx-83.json",
+      "bytes": 808889,
+      "sessions": [
+        "83R",
+        "831",
+        "832",
+        "833"
+      ],
+      "lastVoteDate": "2013-08-05",
+      "chambers": {
+        "H": {
+          "members": 150,
+          "rollCalls": 1401,
+          "records": 210095,
+          "coverage": {
+            "found": 1412,
+            "read": 1401,
+            "skipped": 11,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 2049,
+          "records": 63487,
+          "coverage": {
+            "found": 2051,
+            "read": 2049,
+            "skipped": 2,
+            "impliedYeas": 1457,
+            "repeated": 380
+          }
+        }
+      }
+    },
+    {
+      "term": 84,
+      "label": "84th Legislature",
+      "years": [
+        2015,
+        2016
+      ],
+      "file": "tx-84.json",
+      "bytes": 977390,
+      "sessions": [
+        "84R"
+      ],
+      "lastVoteDate": "2015-06-01",
+      "chambers": {
+        "H": {
+          "members": 152,
+          "rollCalls": 1736,
+          "records": 259958,
+          "coverage": {
+            "found": 1740,
+            "read": 1736,
+            "skipped": 4,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 32,
+          "rollCalls": 2452,
+          "records": 76003,
+          "coverage": {
+            "found": 2456,
+            "read": 2452,
+            "skipped": 4,
+            "impliedYeas": 1300,
+            "repeated": 533
+          }
+        }
+      }
+    },
+    {
+      "term": 85,
+      "label": "85th Legislature",
+      "years": [
+        2017,
+        2018
+      ],
+      "file": "tx-85.json",
+      "bytes": 1119108,
+      "sessions": [
+        "85R",
+        "851"
+      ],
+      "lastVoteDate": "2017-08-15",
+      "chambers": {
+        "H": {
+          "members": 150,
+          "rollCalls": 2115,
+          "records": 317250,
+          "coverage": {
+            "found": 2121,
+            "read": 2115,
+            "skipped": 6,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 2778,
+          "records": 86118,
+          "coverage": {
+            "found": 2778,
+            "read": 2778,
+            "skipped": 0,
+            "impliedYeas": 1346,
+            "repeated": 539
+          }
+        }
+      }
+    },
+    {
+      "term": 86,
+      "label": "86th Legislature",
+      "years": [
+        2019,
+        2020
+      ],
+      "file": "tx-86.json",
+      "bytes": 1011107,
+      "sessions": [
+        "86R"
+      ],
+      "lastVoteDate": "2019-05-27",
+      "chambers": {
+        "H": {
+          "members": 150,
+          "rollCalls": 1951,
+          "records": 292576,
+          "coverage": {
+            "found": 1952,
+            "read": 1951,
+            "skipped": 1,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 2430,
+          "records": 75330,
+          "coverage": {
+            "found": 2431,
+            "read": 2430,
+            "skipped": 1,
+            "impliedYeas": 1405,
+            "repeated": 434
+          }
+        }
+      }
+    },
+    {
+      "term": 87,
+      "label": "87th Legislature",
+      "years": [
+        2021,
+        2022
+      ],
+      "file": "tx-87.json",
+      "bytes": 1002710,
+      "sessions": [
+        "87R",
+        "871",
+        "872",
+        "873"
+      ],
+      "lastVoteDate": "2021-10-18",
+      "chambers": {
+        "H": {
+          "members": 151,
+          "rollCalls": 2035,
+          "records": 304792,
+          "coverage": {
+            "found": 2035,
+            "read": 2035,
+            "skipped": 0,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 2330,
+          "records": 72230,
+          "coverage": {
+            "found": 2330,
+            "read": 2330,
+            "skipped": 0,
+            "impliedYeas": 1388,
+            "repeated": 393
+          }
+        }
+      }
+    },
+    {
+      "term": 88,
+      "label": "88th Legislature",
+      "years": [
+        2023,
+        2024
+      ],
+      "file": "tx-88.json",
+      "bytes": 1201446,
+      "sessions": [
+        "88R",
+        "881",
+        "882",
+        "883",
+        "884"
+      ],
+      "lastVoteDate": "2023-12-01",
+      "chambers": {
+        "H": {
+          "members": 151,
+          "rollCalls": 2325,
+          "records": 347671,
+          "coverage": {
+            "found": 2325,
+            "read": 2325,
+            "skipped": 0,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 2929,
+          "records": 90799,
+          "coverage": {
+            "found": 2930,
+            "read": 2929,
+            "skipped": 1,
+            "impliedYeas": 1430,
+            "repeated": 689
+          }
+        }
+      }
+    },
+    {
+      "term": 89,
+      "label": "89th Legislature",
+      "years": [
+        2025,
+        2026
+      ],
+      "file": "tx-89.json",
+      "bytes": 1831956,
+      "sessions": [
+        "89R",
+        "891",
+        "892"
+      ],
+      "lastVoteDate": "2025-09-04",
+      "chambers": {
+        "H": {
+          "members": 150,
+          "rollCalls": 4235,
+          "records": 635250,
+          "coverage": {
+            "found": 4235,
+            "read": 4235,
+            "skipped": 0,
+            "impliedYeas": 0,
+            "repeated": 0
+          }
+        },
+        "S": {
+          "members": 31,
+          "rollCalls": 3695,
+          "records": 114369,
+          "coverage": {
+            "found": 3695,
+            "read": 3695,
+            "skipped": 0,
+            "impliedYeas": 1660,
+            "repeated": 895
+          }
+        }
+      }
+    }
+  ],
+  "generatedAt": "2026-11-20T06:25:52.748Z",
+  "people": "people.json",
+  "sources": [
+    {
+      "name": "Texas House Journal",
+      "url": "https://journals.house.texas.gov/hjrnl/home.htm"
+    },
+    {
+      "name": "Texas Senate Journal",
+      "url": "https://journals.senate.texas.gov/sjrnl/home.htm"
+    },
+    {
+      "name": "Legislative Reference Library of Texas, member directory",
+      "url": "https://lrl.texas.gov/legeLeaders/members/lrlhome.cfm"
+    }
+  ]
+}
