@@ -38,5 +38,6 @@ All content lives in `index.html`. To update the site: edit, commit, push to `ma
 | `demos/neuron-evolution` | `neuron-evolution-game` | `neuron-evolution-game` |
 | `demos/calcare` | `single-payer-game` | `health-plan-impact-simulator` |
 | `demos/vote-atlas` | `congressional-voting-correlation-tool` | `.` |
+| `demos/lazymath` | `math` | `.` |
 
 The shared workflow is `.github/workflows/publish-demo.yml` here. Each source repository has a short caller workflow that names its demo folder and app folder, plus an Actions secret `BATDEM_SITE_TOKEN` (a fine-grained token with Contents: Read and write on this repository). To add a new demo: copy one of those caller workflows into the new repository, set `demo` and `app_dir`, add the secret, and link `demos/<name>/` from `index.html`.
